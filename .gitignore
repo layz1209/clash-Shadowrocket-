@@ -1,0 +1,8 @@
+*.bak*
+*secret*
+*credential*
+proxies-override.yaml
+clash-verge.yaml
+RlBYFkJJxeSI.yaml
+*.local.yaml
+*.local.conf

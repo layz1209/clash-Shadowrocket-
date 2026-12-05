@@ -1,0 +1,8 @@
+prepend: []
+append:
+  - name: Claude
+    type: select
+    proxies:
+    - Decodo ISP IPv4
+    empty-fallback: REJECT
+delete: []

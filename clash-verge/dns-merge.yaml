@@ -1,0 +1,44 @@
+# Profile Enhancement Merge Template for Clash Verge
+
+dns:
+  respect-rules: false
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://1.1.1.1/dns-query#Proxies
+    - https://1.0.0.1/dns-query#Proxies
+  proxy-server-nameserver:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://1.12.12.12/dns-query#DIRECT
+    - tls://223.5.5.5#DIRECT
+    - tls://119.29.29.29#DIRECT
+  direct-nameserver:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://1.12.12.12/dns-query#DIRECT
+  direct-nameserver-follow-policy: false
+  nameserver-policy:
+    '+.browserleaks.com':
+      - https://1.1.1.1/dns-query#Proxies
+      - https://1.0.0.1/dns-query#Proxies
+    '+.browserleaks.org':
+      - https://1.1.1.1/dns-query#Proxies
+      - https://1.0.0.1/dns-query#Proxies
+    '+.claude.ai':
+      - https://1.1.1.1/dns-query#Proxies
+      - https://1.0.0.1/dns-query#Proxies
+    '+.anthropic.com':
+      - https://1.1.1.1/dns-query#Proxies
+      - https://1.0.0.1/dns-query#Proxies
+    '+.ip.net.coffee':
+      - https://1.1.1.1/dns-query#Proxies
+      - https://1.0.0.1/dns-query#Proxies
+    'geosite:cn,private':
+      - https://223.5.5.5/dns-query#DIRECT
+      - https://1.12.12.12/dns-query#DIRECT
+    '+.snssdk.com':
+      - https://223.5.5.5/dns-query#DIRECT
+      - https://1.12.12.12/dns-query#DIRECT
+    '+.baidustatic.com':
+      - https://223.5.5.5/dns-query#DIRECT
+      - https://1.12.12.12/dns-query#DIRECT

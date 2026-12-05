@@ -1,0 +1,15 @@
+# Profile Enhancement Merge Template for Clash Verge
+
+profile:
+  store-selected: true
+
+tun:
+  exclude-process:
+    - CCUWinUI.exe
+    - GamingCenter3_Cross.exe
+    - GCUService.exe
+    - GCUBridge.exe
+    - BIOS_OTA.exe
+    - OSDTpDetect.exe
+    - GCUUtil.exe
+    - sysConUtil.exe
